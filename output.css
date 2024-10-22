@@ -8775,6 +8775,10 @@ html:has(.drawer-open.drawer-open) {
   height: 1rem;
 }
 
+.h-56 {
+  height: 14rem;
+}
+
 .h-6 {
   height: 1.5rem;
 }
@@ -8785,18 +8789,6 @@ html:has(.drawer-open.drawer-open) {
 
 .h-8 {
   height: 2rem;
-}
-
-.h-40 {
-  height: 10rem;
-}
-
-.h-60 {
-  height: 15rem;
-}
-
-.h-56 {
-  height: 14rem;
 }
 
 .min-h-0 {
@@ -8926,6 +8918,10 @@ html:has(.drawer-open.drawer-open) {
 
 .transform-none {
   transform: none;
+}
+
+.cursor-not-allowed {
+  cursor: not-allowed;
 }
 
 .touch-auto {
@@ -10432,11 +10428,6 @@ html:has(.drawer-open.drawer-open) {
   color: rgb(255 255 255 / var(--tw-text-opacity));
 }
 
-.text-primary {
-  --tw-text-opacity: 1;
-  color: var(--fallback-p,oklch(var(--p)/var(--tw-text-opacity)));
-}
-
 .underline {
   text-decoration-line: underline;
 }
@@ -10825,14 +10816,6 @@ html:has(.drawer-open.drawer-open) {
 
 .forced-color-adjust-none {
   forced-color-adjust: none;
-}
-
-.\[--tab-bg\:yellow\] {
-  --tab-bg: yellow;
-}
-
-.\[--tab-border-color\:orange\] {
-  --tab-border-color: orange;
 }
 
 @media (hover:hover) {
